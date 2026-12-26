@@ -22,7 +22,7 @@ import requests
 # ═══════════════════════════════════════════════════════════════
 
 # 🔴 این خط رو با آدرس واقعی ریپوی خودت عوض کن!
-CLASH_SOURCE_URL = "https://raw.githubusercontent.com/USERNAME/REPO/main/output/clash_config.yaml"
+CLASH_SOURCE_URL = "https://raw.githubusercontent.com/Afsoungar/Essi2/main/output/config.yaml"
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUTPUT_DIR = os.path.join(BASE_DIR, "output")
